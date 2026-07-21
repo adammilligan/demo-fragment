@@ -1,0 +1,18 @@
+.swiperComponent :global {
+  :global(.swiper-slide img) {
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  
+  :global(.swiper-slide) {
+    transition: all .6s ease;
+    transform: scale(0.85) !important;
+    filter: brightness(0.5);
+  }
+  
+  :global(.swiper-slide-active) {
+    z-index: 1;
+    transform: scale(1) !important;
+    filter: unset;
+  }
+}

@@ -1,0 +1,80 @@
+import { ICompany } from '@/shared/types/company';
+import { TRole } from '@/shared/types/role';
+import { ISelectValue } from '@/shared/types/select';
+
+interface IActorOccupation {
+  id: number;
+  name: string;
+  require_casting_role: boolean;
+}
+
+export interface IUser {
+  id: number;
+  state: string;
+  phone: string;
+  activity: {
+    id: TRole;
+    name: string;
+  };
+  allowed_to_use_profile: boolean;
+  birth_date: string;
+  first_name: string;
+  last_name: string;
+  middle_name: string;
+  gender: ISelectValue | null;
+  performed_in_movie: boolean;
+  performed_in_show: boolean;
+  performed_in_ad: boolean;
+  performed_in_video_blog: boolean;
+  hair_color: ISelectValue | null;
+  hair_length: ISelectValue | null;
+  eye_color: ISelectValue | null;
+  address: null;
+  info: string | null;
+  body_type: ISelectValue | null;
+  appearance_type: ISelectValue | null;
+  instagram: string | null;
+  facebook: string | null;
+  vk: string | null;
+  tik_tok: string | null;
+  odnoklassniki: string | null;
+  other_site: string | null;
+  youtube: string | null;
+  height: number;
+  weight: number;
+  top_size: ISelectValue | null;
+  bottom_size: ISelectValue | null;
+  shoe_size: ISelectValue | null;
+  experience: boolean | null;
+  driver_license: ISelectValue[] | null;
+  marital_status: ISelectValue | null;
+  features: ISelectValue[] | null;
+  speech_features: ISelectValue[] | null;
+  filming_restrictions: ISelectValue[] | null;
+  foreign_filming: boolean;
+  salary: string | null;
+  salary_period: ISelectValue | null;
+  city_ids: number[] | null;
+  cities: ISelectValue[] | null;
+  citizenship_id: string | null;
+  email: string | null;
+  skills: ISelectValue[];
+  communication_method: ISelectValue;
+  new_email: string | null;
+  work_permissions: ISelectValue[];
+  profile_visibility: ISelectValue;
+  profile_token: string;
+  restricted_users: string[];
+  profile_fullness_percent: number;
+  photo: string;
+  citizenship: string | null;
+  languages: ISelectValue[];
+  interests: ISelectValue[];
+  interesting_occupations: ISelectValue[];
+  age: number;
+  occupation: IActorOccupation;
+  vk_name: string | null;
+  facebook_name: string | null;
+  instagram_name: string | null;
+  company: ICompany | null;
+}
