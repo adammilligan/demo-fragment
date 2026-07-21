@@ -12,7 +12,7 @@ import {
 import storage from 'redux-persist/lib/storage';
 
 import { classifiersReducer } from '@/entities/classifiers';
-import { profileToEditReducer, userReducer } from '@/entities/user';
+import { userReducer } from '@/entities/user';
 
 import { migrations } from './migrations';
 
@@ -26,8 +26,7 @@ const persistConfig = {
 
 const rootReducer = combineReducers({
   user: userReducer,
-  classifiers: classifiersReducer,
-  profileToEdit: profileToEditReducer
+  classifiers: classifiersReducer
 });
 
 const persistedReducer = persistReducer(persistConfig, rootReducer);

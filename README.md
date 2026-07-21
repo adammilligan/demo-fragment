@@ -13,11 +13,13 @@
 - `apiWrapper` (apisauce) и interceptors для авторизованных запросов
 - Entities: `user`, `castings`, `projects`, `notifications`, `classifiers`
 
+Всё несвязанное с этими страницами (лишние pages/features/entities/shared UI) вырезано.
+
 ## Структура слоёв
 
 ```
 src/
-  app/        # bootstrap, router, store, DI compositions
+  app/        # entry, router, store, DI compositions, theme
   pages/      # страницы (actor/main, director/main, sign-in, welcome)
   widgets/    # sidebar, layouts, casting actions, header
   features/   # auth, create project action
@@ -25,12 +27,4 @@ src/
   shared/     # ui-kit, api wrapper, constants, types, lib
 ```
 
-## Запуск
-
-```bash
-yarn install
-cp .env.example .env   # укажите VITE_API_URL
-yarn dev
-```
-
-После входа роль берётся из `user.activity.id` (`actor` | `director`) и подключается соответствующий роутер с главной страницей.
+Роль пользователя берётся из `user.activity.id` (`actor` | `director`) — от неё зависит, какой роутер и главная страница подключаются.

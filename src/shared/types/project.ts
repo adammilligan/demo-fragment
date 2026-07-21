@@ -1,6 +1,6 @@
 import { ISelectValue } from '@/shared/types/select';
 
-import { TFilmmakerType } from './filmmakers';
+type TFilmmakerType = 'director' | 'producer' | 'scriptwriter';
 
 export interface IProjectCasting {
   application_deadline_date: string;
